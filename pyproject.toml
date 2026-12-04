@@ -50,6 +50,7 @@ dev = [
 testing = [
   "pytest>=9",
   "singer-sdk[testing]",
+  "testcontainers>=4.14",
 ]
 typing = [
   "mypy>=2.1",
@@ -138,5 +139,5 @@ runner = "uv-venv-lock-runner"
 description = "run tests on Python {py_dot_ver}"
 base_python_file = [ ".python-version" ]
 dependency_groups = [ "testing" ]
-pass_env = [ "TARGET_STARROCKS_*" ]
+pass_env = [ "DOCKER_*", "TESTCONTAINERS_*" ]
 commands = [ [ "pytest", { replace = "posargs", default = [ "tests" ], extend = true } ] ]

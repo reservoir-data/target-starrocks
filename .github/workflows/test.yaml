@@ -24,9 +24,3 @@ jobs:
     with:
       pre-commit: true
       lint-args: -m check
-      runtime-paths: |
-        target_starrocks/**
-        tests/**
-        pyproject.toml
-        uv.lock
-        .github/workflows/**

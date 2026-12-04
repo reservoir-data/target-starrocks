@@ -124,14 +124,14 @@ env_list = [
 description = "check for unused, missing and transitive dependencies"
 dependency_groups = [ "dev" ]
 extras = [ "s3" ]
-commands = [ [ "deptry", "." ] ]
+commands = [ [ "deptry", "src" ] ]
 labels = [ "check" ]
 [tool.tox.env.typing]
 description = "type checks"
 dependency_groups = [ "typing" ]
 commands = [
-  [ "mypy", "target_starrocks", "tests" ],
-  [ "ty", "check", "target_starrocks", "tests" ],
+  [ "mypy", "src", "tests" ],
+  [ "ty", "check", "src", "tests" ],
 ]
 labels = [ "check" ]
 [tool.tox.env_run_base]

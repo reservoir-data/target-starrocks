@@ -80,6 +80,7 @@ pydocstyle.convention = "google"
 DEP002 = [ "s3fs" ]
 
 [tool.pyproject-fmt]
+keep_full_version = true
 table_format = "long"
 
 [tool.mypy]

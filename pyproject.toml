@@ -2,7 +2,7 @@
 build-backend = "hatchling.build"
 requires = [
   "hatch-vcs==0.5",
-  "hatchling==1.32.4",
+  "hatchling==1.33.0",
 ]
 
 [project]
@@ -80,6 +80,7 @@ pydocstyle.convention = "google"
 DEP002 = [ "s3fs" ]
 
 [tool.pyproject-fmt]
+keep_full_version = true
 table_format = "long"
 
 [tool.mypy]

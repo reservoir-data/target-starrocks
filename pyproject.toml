@@ -53,8 +53,8 @@ testing = [
   "testcontainers>=4.14",
 ]
 typing = [
-  "mypy>=2.1",
-  "ty>=0.0.50",
+  "mypy>=2.5",
+  "ty>=1.5",
   { include-group = "testing" },
 ]
 

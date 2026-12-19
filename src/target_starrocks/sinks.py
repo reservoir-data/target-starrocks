@@ -159,7 +159,7 @@ class StarRocksConnector(SQLConnector):
         dummy_table.append_column(column)
         create_column_clause = ddl.CreateColumn(column)
         compiled = create_column_clause.compile(self._engine).string
-        return sa.DDL(  # type: ignore[no-untyped-call]
+        return sa.DDL(  # mypy: ignore[no-untyped-call]
             "ALTER TABLE %(table_name)s ADD COLUMN %(create_column_clause)s",
             {
                 "table_name": table_name,
